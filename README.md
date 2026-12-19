@@ -2,7 +2,17 @@
 
 [![English](https://img.shields.io/badge/English-1B5E20?style=flat-square)](README.md) [![中文](https://img.shields.io/badge/%E4%B8%AD%E6%96%87-9e9e9e?style=flat-square)](README.zh-CN.md)
 
-**Studying the layer underneath AI agents**
+**Studying the layer underneath AI agents**. **Research**: just started, no findings yet.
+
+| | |
+|---|---|
+| **Problem** | AI agents depend on a stack of services underneath them, and I do not have a clear map of what each layer is for or where it is heading. |
+| **What I built** | So far, only a first working split of that stack into five layers (compute and inference, memory and data, tools and action, orchestration and runtime, observability and evaluation). No experiments and no code yet. |
+| **Key choice** | Study the whole stack, with the layers side by side, rather than one category of tool: the project was first logged as a narrow study, and I widened it on the day it started so the layers can be compared with each other. |
+| **Results** | None yet. As of 14 December: 0 finished studies or experiments, and no tool, company or product has been compared. The only output is the five-layer map. |
+| **My part, AI's part** | Claude Code drafted the first five-layer map and the project files. I set the question, widened the scope, and decide what gets researched and published; I accept or reject every change. |
+| **What went wrong, and limits** | The project was first logged as a study of a single category of tools; I saw that was too narrow on the first day and widened it. Limits: there are no findings, and the five-layer split is provisional and will change as the research comes in. |
+| **Tools** | Claude Code |
 
 > [!IMPORTANT]
 > **Invite-only reading room: the full write-up of this project.** Design notes, diagrams, data and selected code that this page leaves out. First time here? Request access first: sign-in codes go only to approved emails.
