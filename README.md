@@ -14,7 +14,10 @@
 | **What went wrong, and limits** | The project was first logged as a study of a single category of tools; I saw that was too narrow on the first day and widened it. Limits: there are no findings, and the five-layer split is provisional and will change as the research comes in. |
 | **Tools** | Claude Code |
 
-> A fuller write-up of this project (design notes, diagrams, data and selected code) comes with my job applications, or [ask me for it](https://invite.evanh.dev/request/).
+> [!IMPORTANT]
+> **Want the full project materials?** Design notes, diagrams, data and selected code. If you have my résumé, click “Project notes” in it to read them; or leave your email and I'll open them for you.
+>
+> [![Ask for the materials](https://img.shields.io/badge/Ask%20for%20the%20materials-f0b44c?style=for-the-badge)](https://invite.evanh.dev/request/) [![Already have access? Sign in →](https://img.shields.io/badge/Already%20have%20access%3F%20Sign%20in%20%E2%86%92-2d5aa0?style=for-the-badge)](https://invite.evanh.dev/t1-5/)
 
 ## The idea
 
