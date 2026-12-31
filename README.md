@@ -14,6 +14,10 @@
 | **What went wrong, and limits** | The project was first written up as a study of one category of tools; that was too narrow, and it was widened to the whole stack the same day. Limits: the five layers are a working split and will change as the research comes in. |
 | **Tools** | Claude Code |
 
+<a href="images/poster.en.jpg"><img src="images/poster.en.jpg" width="300" alt="One-page poster"></a>
+
+**One-page poster** · [中文](images/poster.zh.jpg)
+
 > [!IMPORTANT]
 > **Want the full project materials?** Design notes, diagrams, data and selected code. If you have my résumé, click “Project notes” in it to read them; or leave your email and I'll open them for you.
 >
