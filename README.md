@@ -10,7 +10,6 @@
 | **What I built** | A first working map that splits the stack into five layers, listed below. |
 | **Key choice** | Look at all five layers side by side rather than one category of tool, so they can be compared with each other. |
 | **Results** | None yet: no experiments, and no tool, company or product has been compared, so nothing here is a recommendation. |
-| **My part, AI's part** | Claude Code drafted the first five-layer map and the project files. I decide what gets researched, how wide the scope is and what is published, and I accept or reject every change. |
 | **What went wrong, and limits** | The project was first written up as a study of one category of tools; that was too narrow, and it was widened to the whole stack the same day. Limits: the five layers are a working split and will change as the research comes in. |
 | **Tools** | Claude Code |
 
